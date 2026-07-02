@@ -119,6 +119,8 @@ I confirmed this test actually catches the original bug by temporarily restoring
 ## Commit History
 
 All five fixes (plus the regression test) are committed individually on `bugfix/mixtape`:
+<img width="1468" height="384" alt="image" src="https://github.com/user-attachments/assets/05825838-1402-4c86-8da2-6382a9b01a69" />
+
 
 ```
 1aaf985 test: add regression coverage for song-rating notifications
